@@ -36,7 +36,8 @@ http://ecc.ibm.com/case-study/us-en/ECCF-SWC14141USEN
 
 Webinar:  
 
-How IoT will change manufacturing operations?
+How IoT will change manufacturing operations?  
+
 https://engage.vevent.com/index.jsp?seid=90129
 
 
